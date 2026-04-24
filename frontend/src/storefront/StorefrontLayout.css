@@ -1,0 +1,181 @@
+.sf-root {
+    min-height: 100vh;
+    background: var(--bg, #f6f6f6);
+    color: var(--text, #111);
+    font-family: var(--font-body, system-ui);
+}
+
+.sf-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.sf-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+
+    padding: 12px 14px;
+    border-radius: 18px;
+    background: var(--surface, rgba(0, 0, 0, 0.06));
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+.sf-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.sf-logo,
+.sf-logoPh {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    flex: 0 0 44px;
+}
+
+.sf-logo {
+    object-fit: cover;
+    display: block;
+}
+
+.sf-logoPh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-family: var(--font-heading, system-ui);
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.sf-brandText {
+    min-width: 0;
+}
+
+.sf-brandName {
+    font-family: var(--font-heading, system-ui);
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 520px;
+}
+
+.sf-tabs {
+    display: flex;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    flex: 0 0 auto;
+}
+
+.sf-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--text, #111);
+    opacity: 0.9;
+    border: 1px solid transparent;
+    transition: all 120ms ease;
+    white-space: nowrap;
+}
+
+.sf-tab:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.sf-tab.is-active {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: inset 0 -2px 0 var(--accent, var(--primary, #111));
+}
+
+.sf-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    font-size: 12px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.sf-auth {
+    flex: 0 0 auto;
+}
+
+.sf-authBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 14px;
+    font-weight: 900;
+    text-decoration: none;
+    color: var(--text, #111);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    cursor: pointer;
+    transition: all 120ms ease;
+    white-space: nowrap;
+}
+
+.sf-authBtn:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.sf-error {
+    color: crimson;
+    font-weight: 700;
+}
+
+.sf-footer {
+    margin-top: 30px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+@media (max-width: 640px) {
+    .sf-topbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .sf-tabs {
+        width: fit-content;
+    }
+
+    .sf-auth {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .sf-brandName {
+        max-width: 100%;
+    }
+}

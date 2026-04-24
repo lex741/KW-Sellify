@@ -1,0 +1,33 @@
+.ri { display: grid; gap: 6px; }
+
+.ri-stars {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.ri-star {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--text, #111);
+    opacity: 0.28;
+}
+
+.ri-starActive {
+    color: var(--accent, var(--primary, #111));
+    opacity: 0.95;
+}
+
+.ri-caption {
+    font-size: 12px;
+    opacity: 0.8;
+    font-weight: 700;
+}
+
+.ri-disabled { opacity: 0.7; }
+
+.ri-star:disabled { cursor: not-allowed; }

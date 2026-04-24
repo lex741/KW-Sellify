@@ -1,0 +1,413 @@
+.pp {
+    display: grid;
+    gap: 12px;
+}
+
+.pp-error {
+    color: crimson;
+    font-weight: 700;
+}
+
+.pp-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    padding: 10px 12px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 900;
+    color: var(--text, #111);
+    background: var(--surface, rgba(0,0,0,0.06));
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.pp-backIcon {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.pp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.pp-imageCard,
+.pp-infoCard {
+    background: var(--surface, rgba(0,0,0,0.06));
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.10);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.pp-imageCard {
+    overflow: hidden;
+    min-height: 260px;
+}
+
+.pp-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pp-imagePlaceholder {
+    width: 100%;
+    height: 260px;
+    background: rgba(255,255,255,0.10);
+}
+
+.pp-infoCard {
+    padding: 16px;
+}
+
+.pp-title {
+    margin: 0 0 10px;
+    font-family: var(--font-heading, system-ui);
+    font-weight: 900;
+}
+
+.pp-titleRow {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.pp-ratingTop {
+    margin-top: 2px;
+}
+
+.pp-priceRow {
+    display: grid;
+    gap: 6px;
+}
+
+.pp-price {
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.pp-original {
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+.pp-desc {
+    margin: 14px 0 0;
+    opacity: 0.95;
+    white-space: pre-wrap;
+}
+
+.pp-stockRow {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pp-stockBadge {
+    display: inline-flex;
+    align-items: center;
+    height: 26px;
+    padding: 0 10px;
+    border-radius: 999px;
+    font-weight: 900;
+    font-size: 12px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.08);
+}
+
+.pp-stockBadge.is-ok {
+    background: rgba(40, 167, 69, 0.16);
+    border-color: rgba(40, 167, 69, 0.28);
+}
+
+.pp-stockBadge.is-bad {
+    background: rgba(220, 53, 69, 0.16);
+    border-color: rgba(220, 53, 69, 0.28);
+}
+
+.pp-stockQty {
+    font-weight: 800;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.pp-actions {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+.pp-primaryBtn {
+    height: 40px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background: var(--accent, var(--primary, #111));
+    color: #fff;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.pp-primaryBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+@media (max-width: 860px) {
+    .pp-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pp-titleRow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* --- Reviews --- */
+
+.pp-reviewsCard {
+    background: var(--surface, rgba(0,0,0,0.06));
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.10);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+    padding: 16px;
+}
+
+.pp-sectionTitle {
+    font-family: var(--font-heading, system-ui);
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.pp-reviewsSummary {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 16px;
+}
+
+.pp-reviewsAvg {
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(255,255,255,0.06);
+}
+
+.pp-reviewsAvgValue {
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.pp-reviewsAvgCount {
+    font-size: 12px;
+    opacity: 0.8;
+    font-weight: 700;
+}
+
+.pp-hist {
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(255,255,255,0.06);
+}
+
+.pp-histRow {
+    display: grid;
+    grid-template-columns: 18px 1fr 28px;
+    gap: 10px;
+    align-items: center;
+}
+
+.pp-histLabel {
+    font-weight: 900;
+    opacity: 0.9;
+}
+
+.pp-histBar {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.12);
+    overflow: hidden;
+}
+
+.pp-histFill {
+    height: 100%;
+    background: var(--accent, var(--primary, #111));
+    opacity: 0.9;
+}
+
+.pp-histCount {
+    text-align: right;
+    font-weight: 800;
+    opacity: 0.85;
+}
+
+.pp-reviewsErr {
+    color: crimson;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.pp-reviewList {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.pp-reviewItem {
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(255,255,255,0.06);
+}
+
+.pp-reviewHead {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.pp-reviewStars {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.pp-reviewStarsNum {
+    font-weight: 800;
+    opacity: 0.9;
+    font-size: 12px;
+}
+
+.pp-reviewMeta {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 12px;
+    opacity: 0.85;
+    font-weight: 700;
+}
+
+.pp-verified {
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.08);
+    font-weight: 900;
+    opacity: 0.95;
+}
+
+.pp-reviewText {
+    white-space: pre-wrap;
+    opacity: 0.95;
+}
+
+.pp-reviewsEmpty,
+.pp-reviewsLoading {
+    opacity: 0.8;
+    font-weight: 700;
+}
+
+.pp-moreBtn {
+    height: 40px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.06);
+    color: var(--text, #111);
+    font-weight: 900;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.pp-formTitle {
+    font-family: var(--font-heading, system-ui);
+    font-weight: 900;
+    margin: 10px 0 10px;
+}
+
+.pp-reviewForm {
+    display: grid;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(255,255,255,0.06);
+}
+
+.pp-formRow {
+    display: grid;
+    gap: 6px;
+}
+
+.pp-formLabel {
+    font-weight: 900;
+    opacity: 0.95;
+}
+
+.pp-textarea {
+    width: 100%;
+    resize: vertical;
+    border-radius: 12px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.06);
+    color: var(--text, #111);
+    outline: none;
+    font-weight: 600;
+}
+
+.pp-textarea:focus {
+    border-color: var(--accent, var(--primary, #111));
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.10);
+}
+
+.pp-formErr {
+    color: crimson;
+    font-weight: 900;
+}
+
+.pp-formOk {
+    color: var(--text, #111);
+    font-weight: 900;
+    opacity: 0.9;
+}
+
+.pp-submitBtn {
+    height: 40px;
+    padding: 0 14px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background: var(--accent, var(--primary, #111));
+    color: #fff;
+    font-weight: 900;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.pp-submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+@media (max-width: 860px) {
+    .pp-reviewsSummary {
+        grid-template-columns: 1fr;
+    }
+}

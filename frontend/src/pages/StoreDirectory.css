@@ -1,0 +1,154 @@
+.sd {
+    display: grid;
+    gap: 12px;
+}
+
+.sd-head {
+    display: grid;
+    gap: 4px;
+}
+
+.sd-title {
+    margin: 0;
+}
+
+.sd-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.sd-search {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex: 1 1 420px;
+}
+
+.sd-input {
+    min-width: 260px;
+}
+
+.sd-pager {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.sd-pageInfo {
+    font-weight: 900;
+    opacity: 0.85;
+    white-space: nowrap;
+}
+
+.sd-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 980px) {
+    .sd-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .sd-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.sd-card {
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    border-radius: 14px;
+    padding: 14px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    display: grid;
+    gap: 10px;
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.sd-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+}
+
+.sd-cardTop {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    min-width: 0;
+}
+
+.sd-logo,
+.sd-logoPh {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    flex: 0 0 46px;
+}
+
+.sd-logo {
+    object-fit: cover;
+    display: block;
+}
+
+.sd-logoPh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    background: rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+}
+
+.sd-cardText {
+    min-width: 0;
+}
+
+.sd-name {
+    font-weight: 900;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sd-slug {
+    font-weight: 800;
+    font-size: 12px;
+    opacity: 0.65;
+}
+
+.sd-desc {
+    font-weight: 700;
+    opacity: 0.9;
+    min-height: 42px;
+    white-space: pre-wrap;
+}
+
+.sd-descEmpty {
+    opacity: 0.55;
+}
+
+.sd-actions {
+    display: flex;
+}
+
+.sd-go {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sd-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-weight: 900;
+    opacity: 0.8;
+}

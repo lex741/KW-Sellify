@@ -1,0 +1,28 @@
+
+
+.reg-modeCard {
+    margin-bottom: 12px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.reg-formCard {
+    width: 100%;
+}
+
+.reg-modeLabel {
+    margin-bottom: 8px;
+}
+
+.reg-modeHint {
+    margin-top: 10px;
+}
+
+.reg-modeCard .ml-segment {
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.reg-modeCard .ml-segment button {
+    white-space: nowrap;
+}

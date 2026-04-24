@@ -1,0 +1,60 @@
+.pgb {
+    margin-top: 16px;
+    border-radius: 16px;
+    padding: 16px;
+    background: var(--surface, rgba(0,0,0,0.06));
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+    border: 1px solid rgba(255,255,255,0.10);
+}
+
+.pgb-title {
+    font-weight: 900;
+    margin-bottom: 10px;
+    font-family: var(--font-heading, system-ui);
+}
+
+.pgb-empty { opacity: 0.85; }
+
+.pgb-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.pgb-card {
+    text-decoration: none;
+    color: inherit;
+    border-radius: 14px;
+    padding: 12px;
+    background: rgba(255,255,255,0.06);
+    display: block;
+    border: 1px solid rgba(255,255,255,0.10);
+}
+
+.pgb-card:hover {
+    box-shadow: 0 10px 26px rgba(0,0,0,0.16);
+}
+
+.pgb-imageWrap {
+    height: 130px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.pgb-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pgb-name { margin-top: 10px; font-weight: 900; }
+.pgb-priceRow { margin-top: 6px; }
+.pgb-price { font-weight: 900; }
+.pgb-ratingRow { margin-top: 6px; }
+
+.pgb-original {
+    margin-top: 6px;
+    font-size: 12px;
+    opacity: 0.75;
+}

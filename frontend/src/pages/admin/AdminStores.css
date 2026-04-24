@@ -1,0 +1,146 @@
+.as {
+    display: grid;
+    gap: 12px;
+}
+
+.as-header {
+    display: grid;
+    gap: 10px;
+}
+
+.as-title {
+    margin: 0;
+}
+
+.as-filters {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.as-input {
+    width: 320px;
+    max-width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    background: rgba(0,0,0,0.03);
+}
+
+.as-select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    background: rgba(0,0,0,0.03);
+}
+
+.as-btn {
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    background: rgba(0,0,0,0.05);
+    padding: 10px 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.as-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.as-error {
+    color: crimson;
+    font-weight: 800;
+}
+
+.as-card {
+    border: 1px solid rgba(0,0,0,0.12);
+    border-radius: 14px;
+
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+
+    background: #fff;
+}
+
+.as-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    min-width: 1050px;
+}
+
+.as-table th,
+.as-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    vertical-align: middle;
+}
+
+.as-table th {
+    background: rgba(0,0,0,0.04);
+    font-weight: 900;
+}
+
+.as-mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 12px;
+}
+
+.as-pill {
+    display: inline-flex;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 900;
+    font-size: 12px;
+    border: 1px solid rgba(0,0,0,0.15);
+    white-space: nowrap;
+}
+
+.as-pillActive {
+    background: rgba(0, 128, 0, 0.10);
+}
+
+.as-pillBlocked {
+    background: rgba(220, 20, 60, 0.10);
+}
+
+.as-action {
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    padding: 8px 12px;
+    font-weight: 900;
+    cursor: pointer;
+    background: rgba(0,0,0,0.04);
+
+    white-space: nowrap;
+}
+
+.as-actionBlock:hover {
+    border-color: rgba(220, 20, 60, 0.6);
+}
+
+.as-actionUnblock:hover {
+    border-color: rgba(0, 128, 0, 0.6);
+}
+
+.as-empty {
+    padding: 18px 12px;
+    opacity: 0.8;
+    font-weight: 700;
+}
+
+.as-pager {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 12px;
+}
+
+.as-pageInfo {
+    font-weight: 800;
+    opacity: 0.9;
+    white-space: nowrap;
+}

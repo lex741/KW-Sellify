@@ -1,0 +1,16 @@
+.rsm {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rsm-text {
+    font-weight: 800;
+    opacity: 0.95;
+}
+
+.rsm-muted { opacity: 0.55; }
+
+.rsm-sm .rsm-text { font-size: 12px; }
+.rsm-md .rsm-text { font-size: 14px; }
+.rsm-lg .rsm-text { font-size: 16px; }

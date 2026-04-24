@@ -1,0 +1,26 @@
+.rs {
+    position: relative;
+    display: inline-block;
+    line-height: 1;
+    letter-spacing: 1px;
+    user-select: none;
+}
+
+.rs-base {
+    color: var(--text, #111);
+    opacity: 0.25;
+}
+
+.rs-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    color: var(--accent, var(--primary, #111));
+    opacity: 0.95;
+}
+
+.rs-sm { font-size: 12px; }
+.rs-md { font-size: 16px; }
+.rs-lg { font-size: 20px; }

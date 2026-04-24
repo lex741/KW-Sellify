@@ -1,0 +1,92 @@
+.dash {
+    display: grid;
+    gap: 12px;
+}
+
+.dash-head {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.dash-title {
+    margin: 0;
+}
+
+.dash-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 980px) {
+    .dash-cards { grid-template-columns: 1fr; }
+}
+
+.dash-card {
+    display: grid;
+    gap: 8px;
+}
+
+.dash-kpiValue {
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.dash-kpiLabel {
+    font-size: 12px;
+    color: var(--ml-muted);
+    font-weight: 900;
+}
+
+.dash-sectionHead {
+    display: grid;
+    gap: 4px;
+    margin-bottom: 10px;
+}
+
+.dash-sectionTitle {
+    font-weight: 900;
+}
+
+.dash-sectionHint {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ml-muted);
+}
+
+.dash-loadingList {
+    display: grid;
+    gap: 10px;
+    padding: 6px 0;
+}
+
+.dash-skel {
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgba(15,23,42,0.06), rgba(15,23,42,0.03), rgba(15,23,42,0.06));
+    background-size: 200% 100%;
+    animation: dashshine 1.2s linear infinite;
+}
+
+.dash-skelValue {
+    height: 28px;
+    width: 65%;
+}
+
+.dash-skelLabel {
+    height: 14px;
+    width: 55%;
+    border-radius: 10px;
+}
+
+.dash-skelRow {
+    height: 14px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+@keyframes dashshine {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 200% 0%; }
+}
